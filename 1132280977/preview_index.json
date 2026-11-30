@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1132280977",
-  "updated_at": "2026-11-29T10:40:36+00:00",
+  "updated_at": "2026-11-30T03:50:51+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -107,6 +107,13 @@
       "thumb": "波点天使心-动效ios音-无背景.bdi_py_26_light_thumb.png",
       "full": "波点天使心-动效ios音-无背景.bdi_py_26_light_thumb.png",
       "file_id": "6c615c9b3502db6db088a1a30dfbaf43"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "波点天使心-动效ios音1.bds",
+      "thumb": "波点天使心-动效ios音1.bds_py_26_light_thumb.png",
+      "full": "波点天使心-动效ios音1.bds_py_26_light_thumb.png",
+      "file_id": "d1ac034ffe831310b043dbeb045c36a3"
     }
   ]
 }
