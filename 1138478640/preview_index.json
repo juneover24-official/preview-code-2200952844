@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1138478640",
-  "updated_at": "2026-12-02T04:22:00+00:00",
+  "updated_at": "2026-12-02T04:47:24+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -23,6 +23,13 @@
       "thumb": "pink404脆.bds_py_26_light_thumb.png",
       "full": "pink404脆.bds_py_26_light_thumb.png",
       "file_id": "d876c0c28ffc83e95eb805a6fa806174"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "pink404闷.bdi",
+      "thumb": "pink404闷.bdi_py_26_light_thumb.png",
+      "full": "pink404闷.bdi_py_26_light_thumb.png",
+      "file_id": "09d749aad177145a406645e72426d209"
     }
   ]
 }
