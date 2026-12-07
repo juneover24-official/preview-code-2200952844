@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "377430460",
-  "updated_at": "2026-10-29T11:30:33+00:00",
+  "updated_at": "2026-12-07T22:44:01+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -362,6 +362,13 @@
       "thumb": "Doll养成计划-彩.bdi_py_26_light_thumb.png",
       "full": "Doll养成计划-彩.bdi_py_26_light_thumb.png",
       "file_id": "bba6f7290694abf4c6da6dad56ceeb38"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "電子淚-原po病涩-无背景.bds",
+      "thumb": "電子淚-原po病涩-无背景.bds_py_26_light_thumb.png",
+      "full": "電子淚-原po病涩-无背景.bds_py_26_light_thumb.png",
+      "file_id": "49ee6276f3eb0b454e2b9e4cdeb75c33"
     }
   ]
 }
