@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "808370795",
-  "updated_at": "2026-12-03T16:07:57+00:00",
+  "updated_at": "2026-12-08T18:43:38+00:00",
   "skins": [
     {
       "name": "砂糖",
@@ -436,6 +436,13 @@
       "thumb": "清水一心莲-无背景-无背景.bdi_py_26_light_thumb.png",
       "full": "清水一心莲-无背景-无背景.bdi_py_26_light_thumb.png",
       "file_id": "0dc208f702df7f9d5ec54d4b3ef924eb"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "呓语彩.bds",
+      "thumb": "呓语彩.bds_py_26_light_thumb.png",
+      "full": "呓语彩.bds_py_26_light_thumb.png",
+      "file_id": "14376296c95f55046743f3f87a9e23af"
     }
   ]
 }
