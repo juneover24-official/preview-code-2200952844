@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-09T04:26:06+00:00",
+  "updated_at": "2026-12-09T05:33:20+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -100,6 +100,13 @@
       "thumb": "KillerGirl脆-去动效.bdi_py_26_light_thumb.png",
       "full": "KillerGirl脆-去动效.bdi_py_26_light_thumb.png",
       "file_id": "e570ece950adc8293f54c6f5938a8987"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "KillerGirl脆无背景-无背景.bdi",
+      "thumb": "KillerGirl脆无背景-无背景.bdi_py_26_light_thumb.png",
+      "full": "KillerGirl脆无背景-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "99c16ffc2c698730ae8826b1ee456012"
     }
   ]
 }
