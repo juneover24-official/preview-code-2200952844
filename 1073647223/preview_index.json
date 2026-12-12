@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1073647223",
-  "updated_at": "2026-11-23T04:54:02+00:00",
+  "updated_at": "2026-12-12T07:01:35+00:00",
   "skins": [
     {
       "name": "星期一",
@@ -422,6 +422,13 @@
       "thumb": "贴纸收藏册.bds_py_26_light_thumb.png",
       "full": "贴纸收藏册.bds_py_26_light_thumb.png",
       "file_id": "8c679f8cef376e376acef906e4a412cc"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "人偶日记本-原po病涩-彩闷.bdi",
+      "thumb": "人偶日记本-原po病涩-彩闷.bdi_py_26_light_thumb.png",
+      "full": "人偶日记本-原po病涩-彩闷.bdi_py_26_light_thumb.png",
+      "file_id": "c303aa711b06d3e0a1031fe7d42fb589"
     }
   ]
 }
