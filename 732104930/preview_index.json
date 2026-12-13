@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "732104930",
-  "updated_at": "2026-11-28T19:59:30+00:00",
+  "updated_at": "2026-12-13T09:08:25+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -23,6 +23,13 @@
       "thumb": "梦的出口-彩原poKitty.bdi_py_26_light_thumb.png",
       "full": "梦的出口-彩原poKitty.bdi_py_26_light_thumb.png",
       "file_id": "ce9f9040d4c33984c7ff5536e18468c5"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "梦的出口-彩原poKitty.bds",
+      "thumb": "梦的出口-彩原poKitty.bds_py_26_light_thumb.png",
+      "full": "梦的出口-彩原poKitty.bds_py_26_light_thumb.png",
+      "file_id": "bc99868c8e8f2c308b88418d7fd21a76"
     }
   ]
 }
