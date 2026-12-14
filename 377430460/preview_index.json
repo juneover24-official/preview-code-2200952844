@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "377430460",
-  "updated_at": "2026-12-07T22:44:01+00:00",
+  "updated_at": "2026-12-14T09:20:16+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -369,6 +369,13 @@
       "thumb": "電子淚-原po病涩-无背景.bds_py_26_light_thumb.png",
       "full": "電子淚-原po病涩-无背景.bds_py_26_light_thumb.png",
       "file_id": "49ee6276f3eb0b454e2b9e4cdeb75c33"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "梦的开始原poKitty-融.bds",
+      "thumb": "梦的开始原poKitty-融.bds_py_26_light_thumb.png",
+      "full": "梦的开始原poKitty-融.bds_py_26_light_thumb.png",
+      "file_id": "dd1c75c4580c564f3239b205d998e344"
     }
   ]
 }
