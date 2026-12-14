@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "377430460",
-  "updated_at": "2026-12-14T09:20:16+00:00",
+  "updated_at": "2026-12-14T09:37:59+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -376,6 +376,13 @@
       "thumb": "梦的开始原poKitty-融.bds_py_26_light_thumb.png",
       "full": "梦的开始原poKitty-融.bds_py_26_light_thumb.png",
       "file_id": "dd1c75c4580c564f3239b205d998e344"
+    },
+    {
+      "name": "名字不建议加多余的符号",
+      "file": "Hush脆音1彩底原po刀刀2485367591.bds",
+      "thumb": "Hush脆音1彩底原po刀刀2485367591.bds_py_26_light_thumb.png",
+      "full": "Hush脆音1彩底原po刀刀2485367591.bds_py_26_light_thumb.png",
+      "file_id": "35df59df4d5b6e20142a069b3c029d71"
     }
   ]
 }
