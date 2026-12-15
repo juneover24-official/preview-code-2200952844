@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "204961217",
-  "updated_at": "2026-12-15T08:17:01+00:00",
+  "updated_at": "2026-12-15T08:17:16+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -319,6 +319,13 @@
       "thumb": "少女穹.bds_py_26_light_thumb.png",
       "full": "少女穹.bds_py_26_light_thumb.png",
       "file_id": "a0bc893b15829f7004a5cdfae3045d21"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "少女穹-去动效.bds",
+      "thumb": "少女穹-去动效.bds_py_26_light_thumb.png",
+      "full": "少女穹-去动效.bds_py_26_light_thumb.png",
+      "file_id": "8652e049296a1122e7db091fe999791e"
     }
   ]
 }
