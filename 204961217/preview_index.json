@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "204961217",
-  "updated_at": "2026-12-15T08:18:31+00:00",
+  "updated_at": "2026-12-15T08:19:05+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -301,13 +301,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "少女穹.bdi",
-      "thumb": "少女穹.bdi_py_26_light_thumb.png",
-      "full": "少女穹.bdi_py_26_light_thumb.png",
-      "file_id": "88366d6abf25ee18acd927fda292caae"
-    },
-    {
-      "name": "乐妍底包",
       "file": "少女穹.bds",
       "thumb": "少女穹.bds_py_26_light_thumb.png",
       "full": "少女穹.bds_py_26_light_thumb.png",
@@ -326,6 +319,13 @@
       "thumb": "少女穹-无背景.bdi_py_26_light_thumb.png",
       "full": "少女穹-无背景.bdi_py_26_light_thumb.png",
       "file_id": "8ef9623fc7424167432a8de4ed1f24f1"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "少女穹.bdi",
+      "thumb": "少女穹.bdi_py_26_light_thumb.png",
+      "full": "少女穹.bdi_py_26_light_thumb.png",
+      "file_id": "88366d6abf25ee18acd927fda292caae"
     }
   ]
 }
