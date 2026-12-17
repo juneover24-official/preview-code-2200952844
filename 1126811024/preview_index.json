@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-17T15:30:47+00:00",
+  "updated_at": "2026-12-17T15:41:26+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -296,6 +296,13 @@
       "thumb": "少女革命-医疗核-去动效-无背景.bdi_py_26_light_thumb.png",
       "full": "少女革命-医疗核-去动效-无背景.bdi_py_26_light_thumb.png",
       "file_id": "22571d62efc63d61d102da0b8c4b836a"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "少女革命-微恐-去动效.bdi",
+      "thumb": "少女革命-微恐-去动效.bdi_py_26_light_thumb.png",
+      "full": "少女革命-微恐-去动效.bdi_py_26_light_thumb.png",
+      "file_id": "6b06362245aec06028d84ac69ae07dfc"
     }
   ]
 }
