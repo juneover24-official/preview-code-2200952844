@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-17T14:03:30+00:00",
+  "updated_at": "2026-12-17T14:03:39+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -145,13 +145,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "少女革命-脆.bdi",
-      "thumb": "少女革命-脆.bdi_py_26_light_thumb.png",
-      "full": "少女革命-脆.bdi_py_26_light_thumb.png",
-      "file_id": "8a7ac7b9933ec632b12dd46804687e28"
-    },
-    {
-      "name": "乐妍底包",
       "file": "少女革命-闷-无背景.bdi",
       "thumb": "少女革命-闷-无背景.bdi_py_26_light_thumb.png",
       "full": "少女革命-闷-无背景.bdi_py_26_light_thumb.png",
@@ -177,6 +170,13 @@
       "thumb": "少女革命-微恐-无背景.bdi_py_26_light_thumb.png",
       "full": "少女革命-微恐-无背景.bdi_py_26_light_thumb.png",
       "file_id": "e7e99c4008e96b3e2896c2a0b91b20af"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "少女革命-脆.bdi",
+      "thumb": "少女革命-脆.bdi_py_26_light_thumb.png",
+      "full": "少女革命-脆.bdi_py_26_light_thumb.png",
+      "file_id": "8a7ac7b9933ec632b12dd46804687e28"
     }
   ]
 }
