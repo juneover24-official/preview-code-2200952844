@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-22T13:44:01+00:00",
+  "updated_at": "2026-12-22T13:44:07+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -313,13 +313,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "纯净水-转换-Logo转换-透明Logo.bds",
-      "thumb": "纯净水-转换-Logo转换-透明Logo.bds_py_26_light_thumb.png",
-      "full": "纯净水-转换-Logo转换-透明Logo.bds_py_26_light_thumb.png",
-      "file_id": "8c4bc7f013752fc399178f358ac0fa0b"
-    },
-    {
-      "name": "乐妍底包",
       "file": "纯净水.bdi",
       "thumb": "纯净水.bdi_py_26_light_thumb.png",
       "full": "纯净水.bdi_py_26_light_thumb.png",
@@ -331,6 +324,13 @@
       "thumb": "纯净水-无背景.bdi_py_26_light_thumb.png",
       "full": "纯净水-无背景.bdi_py_26_light_thumb.png",
       "file_id": "bf504c0b680aa8732e566a9dce8aa233"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "纯净水-转换-Logo转换-透明Logo.bds",
+      "thumb": "纯净水-转换-Logo转换-透明Logo.bds_py_26_light_thumb.png",
+      "full": "纯净水-转换-Logo转换-透明Logo.bds_py_26_light_thumb.png",
+      "file_id": "8c4bc7f013752fc399178f358ac0fa0b"
     }
   ]
 }
