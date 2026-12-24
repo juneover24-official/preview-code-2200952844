@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-24T00:23:12+00:00",
+  "updated_at": "2026-12-24T00:23:20+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -359,6 +359,13 @@
       "thumb": "萌物超度-闷.bds_py_26_light_thumb.png",
       "full": "萌物超度-闷.bds_py_26_light_thumb.png",
       "file_id": "bf30497e71ff3aeb0c3b8fda676249a4"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "萌物超度-闷-去动效-无背景.bdi",
+      "thumb": "萌物超度-闷-去动效-无背景.bdi_py_26_light_thumb.png",
+      "full": "萌物超度-闷-去动效-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "46d5b79dc376a48ca3010507a1ba9bd3"
     }
   ]
 }
