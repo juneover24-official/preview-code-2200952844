@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-25T13:55:05+00:00",
+  "updated_at": "2026-12-25T13:56:18+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -299,13 +299,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "纯净水.bdi",
-      "thumb": "纯净水.bdi_py_26_light_thumb.png",
-      "full": "纯净水.bdi_py_26_light_thumb.png",
-      "file_id": "ce00d7ec76613ed4e087a0e37d0ce7d1"
-    },
-    {
-      "name": "乐妍底包",
       "file": "萌物超度-闷.bds",
       "thumb": "萌物超度-闷.bds_py_26_light_thumb.png",
       "full": "萌物超度-闷.bds_py_26_light_thumb.png",
@@ -415,6 +408,13 @@
       "thumb": "少女革命-脆.bdi_py_26_light_thumb.png",
       "full": "少女革命-脆.bdi_py_26_light_thumb.png",
       "file_id": "8a7ac7b9933ec632b12dd46804687e28"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "纯净水.bdi",
+      "thumb": "纯净水.bdi_py_26_light_thumb.png",
+      "full": "纯净水.bdi_py_26_light_thumb.png",
+      "file_id": "ce00d7ec76613ed4e087a0e37d0ce7d1"
     }
   ]
 }
