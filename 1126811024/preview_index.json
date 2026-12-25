@@ -1,15 +1,8 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-24T07:38:27+00:00",
+  "updated_at": "2026-12-25T13:29:43+00:00",
   "skins": [
-    {
-      "name": "乐妍底包",
-      "file": "人偶天堂脆.bdi",
-      "thumb": "人偶天堂脆.bdi_py_26_light_thumb.png",
-      "full": "人偶天堂脆.bdi_py_26_light_thumb.png",
-      "file_id": "6b6469791c0411188ab20a5ac5213b0a"
-    },
     {
       "name": "乐妍底包",
       "file": "人偶天堂闷-无背景-无背景.bdi",
@@ -415,6 +408,13 @@
       "thumb": "萌物超度-闷-去动效.bdi_py_26_light_thumb.png",
       "full": "萌物超度-闷-去动效.bdi_py_26_light_thumb.png",
       "file_id": "6017914c20b99692e53b2d05b073738e"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "人偶天堂脆.bdi",
+      "thumb": "人偶天堂脆.bdi_py_26_light_thumb.png",
+      "full": "人偶天堂脆.bdi_py_26_light_thumb.png",
+      "file_id": "6b6469791c0411188ab20a5ac5213b0a"
     }
   ]
 }
