@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-25T13:57:46+00:00",
+  "updated_at": "2026-12-25T19:14:43+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -415,6 +415,13 @@
       "thumb": "萌物超度-闷.bdi_py_26_light_thumb.png",
       "full": "萌物超度-闷.bdi_py_26_light_thumb.png",
       "file_id": "0f67f7ba65390cae1ced015e207799b1"
+    },
+    {
+      "name": "雪國之女 闷",
+      "file": "雪國之女闷.bds",
+      "thumb": "雪國之女闷.bds_py_26_light_thumb.png",
+      "full": "雪國之女闷.bds_py_26_light_thumb.png",
+      "file_id": "376bf6ec34f20f7cb41caa5209de21ec"
     }
   ]
 }
