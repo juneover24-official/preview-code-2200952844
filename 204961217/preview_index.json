@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "204961217",
-  "updated_at": "2026-12-26T17:58:14+00:00",
+  "updated_at": "2026-12-26T18:00:36+00:00",
   "skins": [
     {
       "name": "名字不建议加多余的符号",
@@ -347,6 +347,13 @@
       "thumb": "凌波丽原poKitty-彩.bds_py_26_light_thumb.png",
       "full": "凌波丽原poKitty-彩.bds_py_26_light_thumb.png",
       "file_id": "01f101c358596f066f17823b5074469b"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "凌波丽原poKitty-彩二.bdi",
+      "thumb": "凌波丽原poKitty-彩二.bdi_py_26_light_thumb.png",
+      "full": "凌波丽原poKitty-彩二.bdi_py_26_light_thumb.png",
+      "file_id": "f1e2cf9b069c62a2f2084ecd73542adc"
     }
   ]
 }
