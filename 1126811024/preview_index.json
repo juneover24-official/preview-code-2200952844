@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2026-12-29T03:09:07+00:00",
+  "updated_at": "2026-12-29T04:45:06+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -478,6 +478,13 @@
       "thumb": "黑莓-脆.bds_py_26_light_thumb.png",
       "full": "黑莓-脆.bds_py_26_light_thumb.png",
       "file_id": "c12efcf701a19a95e5528c847459e203"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "黑莓-脆-去动效-无背景.bdi",
+      "thumb": "黑莓-脆-去动效-无背景.bdi_py_26_light_thumb.png",
+      "full": "黑莓-脆-去动效-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "c9fe32dc241a782cfbe78d93534a9561"
     }
   ]
 }
