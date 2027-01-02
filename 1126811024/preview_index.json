@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2027-01-02T10:38:34+00:00",
+  "updated_at": "2027-01-02T10:38:46+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -548,6 +548,13 @@
       "thumb": "幻痛止剂-闷-无背景.bdi_py_26_light_thumb.png",
       "full": "幻痛止剂-闷-无背景.bdi_py_26_light_thumb.png",
       "file_id": "6b4ab448ccb7e136b6dbe647b4e7d564"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "幻痛止剂-脆.bdi",
+      "thumb": "幻痛止剂-脆.bdi_py_26_light_thumb.png",
+      "full": "幻痛止剂-脆.bdi_py_26_light_thumb.png",
+      "file_id": "95ca962f9668b7c55d468bae9b1827e2"
     }
   ]
 }
