@@ -1,7 +1,7 @@
 {
   "qq_number": "2200952844",
   "group_number": "1126811024",
-  "updated_at": "2027-01-02T10:42:10+00:00",
+  "updated_at": "2027-01-02T10:42:38+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -530,13 +530,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "幻痛止剂-脆-无背景.bdi",
-      "thumb": "幻痛止剂-脆-无背景.bdi_py_26_light_thumb.png",
-      "full": "幻痛止剂-脆-无背景.bdi_py_26_light_thumb.png",
-      "file_id": "8da0c368d4bc486a98191a9024d818c5"
-    },
-    {
-      "name": "乐妍底包",
       "file": "幻痛止剂-闷-无背景.bdi",
       "thumb": "幻痛止剂-闷-无背景.bdi_py_26_light_thumb.png",
       "full": "幻痛止剂-闷-无背景.bdi_py_26_light_thumb.png",
@@ -569,6 +562,13 @@
       "thumb": "幻痛止剂-脆.bdi_py_26_light_thumb.png",
       "full": "幻痛止剂-脆.bdi_py_26_light_thumb.png",
       "file_id": "95ca962f9668b7c55d468bae9b1827e2"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "幻痛止剂-脆-无背景.bdi",
+      "thumb": "幻痛止剂-脆-无背景.bdi_py_26_light_thumb.png",
+      "full": "幻痛止剂-脆-无背景.bdi_py_26_light_thumb.png",
+      "file_id": "8da0c368d4bc486a98191a9024d818c5"
     }
   ]
 }
